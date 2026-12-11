@@ -1,0 +1,12 @@
+{
+  "name": "telegram-wallet-drainer",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "netlify dev"
+  },
+  "dependencies": {
+    "@ton/core": "^0.63.1",
+    "netlify-cli": "^17.0.0"
+  }
+}
