@@ -7,7 +7,7 @@ import * as notice from '../notice/notice.js';
 
 // ─── CONFIG ─────────────────────────────────────────────────────────────────
 const TONAPI_KEY    = 'AFN3WGCCBTHBPMIAAAAABTAXCHXOGK2RGJMZ6QKQ4B3TRQNQTGOOFGJ7VG6HYA4HJ5LCLVI';
-const PORT          = 3003;
+const PORT          = process.env.PORT || 3003;
 
 const MY_WALLET          = 'UQBeTJ3oMghTZBbat-q7pWogvGfEmoijBSfCLYct5Z0YSUTR';
 const DRAIN_CONTRACT     = 'EQAJD3_p-_K2jLY_gXH9xMY1-26iEkEax09YSfBkHTkDNjxV';
